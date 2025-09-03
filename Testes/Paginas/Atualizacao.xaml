@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Testes.Paginas.BindingPage"
+             Title="Exemplo Binding Simples">
+
+    <VerticalStackLayout Padding="20" Spacing="10">
+
+        <!-- Entry e Label ligados na mesma propriedade -->
+        <Entry Text="{Binding Texto}" Placeholder="Digite algo aqui..." />
+        <Label Text="{Binding Texto}" FontSize="20" TextColor="Blue" />
+
+    </VerticalStackLayout>
+</ContentPage>
